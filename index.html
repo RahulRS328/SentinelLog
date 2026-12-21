@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; base-uri 'none'">
+<title>SentinelLog · Security operations</title>
+<link rel="stylesheet" href="style.css">
+<header><strong><svg width="29" height="32" viewBox="0 0 30 32" aria-hidden="true"><path fill="#50e4be" d="M15 1 29 6V15Q28 25 15 31Q2 25 1 15V6Z"/><path fill="none" stroke="#102231" stroke-width="3" d="M5 16H10L13 10L17 21L20 16H25"/></svg>SentinelLog</strong><span>Security operations</span><b>● &nbsp; Local analysis</b></header>
+<main>
+<section><div><small>SENTINELLOG 2.0 &nbsp; / &nbsp; WINDOWS</small><h1>Incident queue</h1></div>
+<nav><button id="reset">Load demo</button><button id="export">Export JSON</button><button class="accent" id="import">↑ &nbsp; Import JSONL</button><input type="file" id="file" hidden></nav></section>
+<section id="controls"><nav><button id="monitor">Live monitor</button><button id="pause" hidden>Pause</button></nav><p id="heartbeat" role="status"></p></section>
+<div id="channels"></div>
+<p id="status" role="status"></p>
+<div id="metrics"></div>
+<article><section><h2>Event volume</h2><span>5-minute intervals · UTC</span></section><div id="chart"></div></article>
+<div class="split">
+<article><section><h2 id="count"></h2><select aria-label="Severity" id="filter"><option>All severities</option><option>Critical</option><option>High</option><option>Medium</option></select></section>
+<input id="query" type="search" aria-label="Search alerts" placeholder="Search by rule, IP, host or account">
+<div id="queue"></div></article>
+<article id="detail"></article>
+</div>
+<article id="logs">
+<section><h2>Event explorer</h2><nav><select id="source" aria-label="Event channel"></select><input type="search" id="search" placeholder="Event ID, provider, IP…" aria-label="Search events"></nav></section>
+<p id="total"></p>
+<div class="scroll"><table><thead><tr><th>UTC timestamp</th><th>Channel</th><th>Event ID</th><th>Level</th><th>Provider / source</th><th>Activity</th><th>Record</th></tr></thead><tbody id="records"></tbody></table></div>
+<pre id="eventInfo">Select a record to inspect its fields.</pre>
+</article>
+<footer>SentinelLog 2.0 &nbsp; · &nbsp; Local processing &nbsp; · &nbsp; All times UTC</footer>
+</main>
+<script src="demo.js"></script><script src="engine.js"></script><script src="windows.js"></script><script src="app.js"></script><script src="live.js"></script>
+</html>

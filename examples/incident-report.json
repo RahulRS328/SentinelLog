@@ -1,0 +1,283 @@
+{
+  "dataset": "Synthetic training data only",
+  "source": "sample.jsonl",
+  "events": 203,
+  "rejected": 0,
+  "alertCount": 5,
+  "alerts": [
+    {
+      "id": "SL03",
+      "name": "Login after repeated failures",
+      "severity": "Critical",
+      "time": "2026-06-15T09:48:20Z",
+      "src": "192.0.2.45",
+      "host": "vpn-01",
+      "evidence": [
+        {
+          "line": 161,
+          "time": "2026-06-15T09:47:20Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        },
+        {
+          "line": 162,
+          "time": "2026-06-15T09:47:29Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        },
+        {
+          "line": 163,
+          "time": "2026-06-15T09:47:38Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        },
+        {
+          "line": 165,
+          "time": "2026-06-15T09:47:47Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        },
+        {
+          "line": 166,
+          "time": "2026-06-15T09:47:56Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        },
+        {
+          "line": 169,
+          "time": "2026-06-15T09:48:20Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "success",
+          "user": "alex"
+        }
+      ]
+    },
+    {
+      "id": "SL01",
+      "name": "Repeated login failures",
+      "severity": "High",
+      "time": "2026-06-15T09:47:56Z",
+      "src": "192.0.2.45",
+      "host": "vpn-01",
+      "evidence": [
+        {
+          "line": 161,
+          "time": "2026-06-15T09:47:20Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        },
+        {
+          "line": 162,
+          "time": "2026-06-15T09:47:29Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        },
+        {
+          "line": 163,
+          "time": "2026-06-15T09:47:38Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        },
+        {
+          "line": 165,
+          "time": "2026-06-15T09:47:47Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        },
+        {
+          "line": 166,
+          "time": "2026-06-15T09:47:56Z",
+          "host": "vpn-01",
+          "src": "192.0.2.45",
+          "type": "failure",
+          "user": "alex"
+        }
+      ]
+    },
+    {
+      "id": "SL01",
+      "name": "Repeated login failures",
+      "severity": "High",
+      "time": "2026-06-15T09:36:48Z",
+      "src": "192.0.2.91",
+      "host": "app-02",
+      "evidence": [
+        {
+          "line": 120,
+          "time": "2026-06-15T09:35:20Z",
+          "host": "app-02",
+          "src": "192.0.2.91",
+          "type": "failure",
+          "user": "dev"
+        },
+        {
+          "line": 122,
+          "time": "2026-06-15T09:35:42Z",
+          "host": "app-02",
+          "src": "192.0.2.91",
+          "type": "failure",
+          "user": "dev"
+        },
+        {
+          "line": 124,
+          "time": "2026-06-15T09:36:04Z",
+          "host": "app-02",
+          "src": "192.0.2.91",
+          "type": "failure",
+          "user": "dev"
+        },
+        {
+          "line": 126,
+          "time": "2026-06-15T09:36:26Z",
+          "host": "app-02",
+          "src": "192.0.2.91",
+          "type": "failure",
+          "user": "dev"
+        },
+        {
+          "line": 128,
+          "time": "2026-06-15T09:36:48Z",
+          "host": "app-02",
+          "src": "192.0.2.91",
+          "type": "failure",
+          "user": "dev"
+        }
+      ]
+    },
+    {
+      "id": "SL02",
+      "name": "Multiple accounts targeted",
+      "severity": "High",
+      "time": "2026-06-15T09:23:25Z",
+      "src": "192.0.2.73",
+      "host": "vpn-01",
+      "evidence": [
+        {
+          "line": 78,
+          "time": "2026-06-15T09:22:40Z",
+          "host": "vpn-01",
+          "src": "192.0.2.73",
+          "type": "failure",
+          "user": "sam"
+        },
+        {
+          "line": 79,
+          "time": "2026-06-15T09:22:55Z",
+          "host": "vpn-01",
+          "src": "192.0.2.73",
+          "type": "failure",
+          "user": "eli"
+        },
+        {
+          "line": 81,
+          "time": "2026-06-15T09:23:10Z",
+          "host": "vpn-01",
+          "src": "192.0.2.73",
+          "type": "failure",
+          "user": "lee"
+        },
+        {
+          "line": 83,
+          "time": "2026-06-15T09:23:25Z",
+          "host": "vpn-01",
+          "src": "192.0.2.73",
+          "type": "failure",
+          "user": "kim"
+        }
+      ]
+    },
+    {
+      "id": "SL04",
+      "name": "Multiple ports denied",
+      "severity": "Medium",
+      "time": "2026-06-15T09:09:42Z",
+      "src": "192.0.2.82",
+      "host": "edge-01",
+      "evidence": [
+        {
+          "line": 29,
+          "time": "2026-06-15T09:09:00Z",
+          "host": "edge-01",
+          "src": "192.0.2.82",
+          "type": "deny",
+          "port": 8000
+        },
+        {
+          "line": 30,
+          "time": "2026-06-15T09:09:06Z",
+          "host": "edge-01",
+          "src": "192.0.2.82",
+          "type": "deny",
+          "port": 8001
+        },
+        {
+          "line": 31,
+          "time": "2026-06-15T09:09:12Z",
+          "host": "edge-01",
+          "src": "192.0.2.82",
+          "type": "deny",
+          "port": 8002
+        },
+        {
+          "line": 32,
+          "time": "2026-06-15T09:09:18Z",
+          "host": "edge-01",
+          "src": "192.0.2.82",
+          "type": "deny",
+          "port": 8003
+        },
+        {
+          "line": 34,
+          "time": "2026-06-15T09:09:24Z",
+          "host": "edge-01",
+          "src": "192.0.2.82",
+          "type": "deny",
+          "port": 8004
+        },
+        {
+          "line": 35,
+          "time": "2026-06-15T09:09:30Z",
+          "host": "edge-01",
+          "src": "192.0.2.82",
+          "type": "deny",
+          "port": 8005
+        },
+        {
+          "line": 36,
+          "time": "2026-06-15T09:09:36Z",
+          "host": "edge-01",
+          "src": "192.0.2.82",
+          "type": "deny",
+          "port": 8006
+        },
+        {
+          "line": 38,
+          "time": "2026-06-15T09:09:42Z",
+          "host": "edge-01",
+          "src": "192.0.2.82",
+          "type": "deny",
+          "port": 8007
+        }
+      ]
+    }
+  ]
+}

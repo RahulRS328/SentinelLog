@@ -1,0 +1,22 @@
+*
+!/.gitignore
+!/app.js
+!/demo.js
+!/engine.js
+!/engine.test.js
+!/generate.js
+!/live.js
+!/windows.js
+!/windows.test.js
+!/index.html
+!/style.css
+!/sample.jsonl
+!/README.md
+!/examples/
+!/examples/incident-report.json
+!/examples/detection-tests.yml
+!/.vscode/
+!/.vscode/launch.json
+!/dashboard.png
+!/Monitor.ps1
+!/Start SentinelLog.cmd
