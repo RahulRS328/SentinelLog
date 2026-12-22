@@ -114,7 +114,7 @@ git diff --exit-code -- demo.js sample.jsonl examples/incident-report.json
 - [generate.js](generate.js) rebuilds the raw fixture and its offline browser copy.
 - [engine.test.js](engine.test.js) covers expected evidence, time boundaries, grouping, suppression, resets and invalid input.
 - [windows.js](windows.js) maps Windows events to alerts. [Windows tests](windows.test.js) exercise the mapping with simulated records.
-- The [optional GitHub Actions template](examples/detection-tests.yml) runs the tests and checks the generated evidence. To enable it in a fork, copy it to `.github/workflows/test.yml`.
+- [GitHub Actions](.github/workflows/tests.yml) runs the detection tests and checks the generated evidence on every push and pull request.
 
 ## Scope
 
